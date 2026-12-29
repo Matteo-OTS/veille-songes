@@ -1,5 +1,15 @@
 # Veille des Songes
 
+## Windows 10 et 11 x64
+
+[Télécharger Veille des Songes V5 pour Windows](https://github.com/Matteo-OTS/veille-songes/releases/download/windows-v5/Veille-Songes-Windows-V5.exe)
+
+Ouvre le fichier .exe. Le logiciel utilise Microsoft Edge WebView2 et .NET Framework 4.8. Windows peut afficher un avertissement car le logiciel ne dispose pas de signature Authenticode.
+
+Le bestiaire est actualisé automatiquement. Une pastille rouge sur MAJ indique une nouvelle version Windows. Clique pour lancer le téléchargement dans ton navigateur, puis ouvre le nouveau fichier à la place du précédent. Les favoris et les corrections restent associés au profil Windows. Ils ne sont pas synchronisés avec Android.
+
+## Android
+
 [Télécharger la V5 pour Android](https://github.com/Matteo-OTS/veille-songes/releases/download/v5/Veille-Songes-V5.apk) · [Dernière version](https://github.com/Matteo-OTS/veille-songes/releases/latest)
 
 Installe la V5 directement sur la V4 sans la désinstaller. La V3 reste séparée.
