@@ -2,11 +2,13 @@
 
 ## Windows 10 et 11 x64
 
-[Télécharger Veille des Songes V6 pour Windows](https://github.com/Matteo-OTS/veille-songes/releases/download/windows-v6/Veille-Songes-Windows-V6.exe)
+[Télécharger Veille des Songes V7 pour Windows](https://github.com/Matteo-OTS/veille-songes/releases/download/windows-v7/Veille-Songes-Windows-V7.exe)
 
 Ouvre le fichier .exe. Le logiciel utilise Microsoft Edge WebView2 et .NET Framework 4.8. Windows peut afficher un avertissement car le logiciel ne dispose pas de signature Authenticode.
 
-Le bestiaire est actualisé automatiquement. Une pastille rouge sur MAJ indique une nouvelle version Windows. Clique pour lancer le téléchargement dans ton navigateur, puis ouvre le nouveau fichier à la place du précédent. Les favoris et les corrections restent associés au profil Windows. Ils ne sont pas synchronisés avec Android.
+Si tu utilises la V5 ou la V6, ouvre la V7 une première fois. Ensuite, quand une pastille rouge apparaît, clique sur MAJ. Le logiciel vérifie le téléchargement, se remplace au même emplacement et redémarre tout seul. Le nom du fichier reste identique pour préserver les raccourcis. Le dossier doit autoriser les modifications. La sauvegarde du fichier précédent porte le suffixe .previous.
+
+Le bestiaire est actualisé automatiquement. Les favoris et les corrections restent associés au profil Windows. Ils ne sont pas synchronisés avec Android.
 
 ## Android
 
